@@ -1,0 +1,26 @@
+# Dataset
+/dataset/
+
+# Model checkpoints
+/models/*.pth
+/models/*.pt
+/models/*.ckpt
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables
+.env
+
+# Operating system files
+.DS_Store
+Thumbs.db
